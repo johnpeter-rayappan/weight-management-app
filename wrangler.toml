@@ -1,0 +1,11 @@
+# Cloudflare Worker serving the Flutter web build as static assets.
+# Deployed by GitHub Actions (.github/workflows/ci.yml) using the
+# CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repository secrets.
+name = "weight-management-app"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./build/web"
+# Single-page app: serve index.html for unknown paths so client-side
+# routing and deep links work.
+not_found_handling = "single-page-application"
