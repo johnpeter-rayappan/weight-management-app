@@ -1,0 +1,55 @@
+name: weight_management_app
+description: >-
+  Open-source cross-platform weight management app. One Flutter codebase for
+  native iOS, Android, Windows, macOS, Linux and Web. All data is stored
+  locally on the device — no database, no backend, no account.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management + dependency injection
+  flutter_riverpod: ^2.6.1
+
+  # Local storage only (localStorage on web, platform preferences on native)
+  shared_preferences: ^2.3.2
+
+  # Formatting / i18n. `any` on purpose: flutter_localizations pins an
+  # exact intl version per Flutter release, so a fixed constraint here is
+  # the classic cause of `pub get` failures after a Flutter upgrade.
+  # The resolved version is locked in pubspec.lock after first `pub get`.
+  intl: any
+
+  # Charts
+  fl_chart: ^0.70.2
+
+  # Daily reminders (native local notifications; no-op on web)
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+  # Resolves the device's IANA time zone so daily reminders fire at the
+  # correct local wall-clock time (the timezone package defaults to UTC
+  # until setLocalLocation is called). Documented companion of
+  # flutter_local_notifications.
+  flutter_timezone: ^4.0.0
+
+  # JSON export / import
+  path_provider: ^2.1.5
+  share_plus: ^10.1.2
+  file_picker: ^8.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
