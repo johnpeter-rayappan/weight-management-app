@@ -19,10 +19,11 @@ pluginManagement {
 
 plugins {
     id("dev.flutter.flutter-plugin-loader") version "1.0.0"
-    // AGP 8.7.3 supports compileSdk 35 (current Flutter stable) and pairs
-    // with the Gradle 8.10+ wrapper that `flutter create .` regenerates.
-    id("com.android.application") version "8.7.3" apply false
-    id("org.jetbrains.kotlin.android") version "2.1.0" apply false
+    // Versions must match the Gradle wrapper (9.5.0) and the Flutter SDK
+    // template (Flutter 3.50): AGP 9.3.1 + Kotlin 2.4.20. AGP 8.x fails
+    // on Gradle 9.
+    id("com.android.application") version "9.3.1" apply false
+    id("org.jetbrains.kotlin.android") version "2.4.20" apply false
 }
 
 include(":app")
