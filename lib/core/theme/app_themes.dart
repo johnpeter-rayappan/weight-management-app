@@ -110,7 +110,7 @@ ColorScheme _midnightAdjust(ColorScheme scheme, Brightness brightness) {
     outline: const Color(0xFF8A8A8A),
     outlineVariant: const Color(0xFF3D3D3D),
     inverseSurface: const Color(0xFFF5F5F5),
-    inverseOnSurface: const Color(0xFF1A1A1A),
+    onInverseSurface: const Color(0xFF1A1A1A),
     surfaceTint: const Color(0xFF1E1E1E),
   );
 }
@@ -133,7 +133,7 @@ ColorScheme _cinemaAdjust(ColorScheme scheme, Brightness brightness) {
     outline: const Color(0xFF8C8C8C),
     outlineVariant: const Color(0xFF404040),
     inverseSurface: const Color(0xFFF5F5F5),
-    inverseOnSurface: const Color(0xFF1B1B1B),
+    onInverseSurface: const Color(0xFF1B1B1B),
     surfaceTint: const Color(0xFF202020),
   );
 }
@@ -170,7 +170,7 @@ ColorScheme _monoAdjust(ColorScheme scheme, Brightness brightness) {
       outline: const Color(0xFF767676),
       outlineVariant: const Color(0xFFC9C9C9),
       inverseSurface: const Color(0xFF2E2E2E),
-      inverseOnSurface: const Color(0xFFF2F2F2),
+      onInverseSurface: const Color(0xFFF2F2F2),
       inversePrimary: const Color(0xFFE3E3E3),
       surfaceTint: const Color(0xFF1A1A1A),
       primaryFixed: const Color(0xFFE3E3E3),
@@ -213,7 +213,7 @@ ColorScheme _monoAdjust(ColorScheme scheme, Brightness brightness) {
     outline: const Color(0xFF8A8A8A),
     outlineVariant: const Color(0xFF404040),
     inverseSurface: const Color(0xFFE8E8E8),
-    inverseOnSurface: const Color(0xFF1A1A1A),
+    onInverseSurface: const Color(0xFF1A1A1A),
     inversePrimary: const Color(0xFF1A1A1A),
     surfaceTint: const Color(0xFFF2F2F2),
     primaryFixed: const Color(0xFFE3E3E3),

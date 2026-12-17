@@ -36,12 +36,12 @@ class _PulseOnChangeState extends State<PulseOnChange>
     );
     _scale = TweenSequence<double>([
       TweenSequenceItem(
-        tween: Tween(begin: 1, end: 1.35)
+        tween: Tween<double>(begin: 1, end: 1.35)
             .chain(CurveTween(curve: Curves.easeOut)),
         weight: 40,
       ),
       TweenSequenceItem(
-        tween: Tween(begin: 1.35, end: 1)
+        tween: Tween<double>(begin: 1.35, end: 1)
             .chain(CurveTween(curve: Curves.elasticOut)),
         weight: 60,
       ),

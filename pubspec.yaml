@@ -32,13 +32,13 @@ dependencies:
   fl_chart: ^0.70.2
 
   # Daily reminders (native local notifications; no-op on web)
-  flutter_local_notifications: ^18.0.1
+  flutter_local_notifications: ^19.0.0
   timezone: ^0.10.0
   # Resolves the device's IANA time zone so daily reminders fire at the
   # correct local wall-clock time (the timezone package defaults to UTC
   # until setLocalLocation is called). Documented companion of
   # flutter_local_notifications.
-  flutter_timezone: ^4.0.0
+  flutter_timezone: ^5.0.0
 
   # JSON export / import
   path_provider: ^2.1.5

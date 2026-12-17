@@ -109,7 +109,7 @@ class WeightChart extends StatelessWidget {
                       constraints.maxWidth < 360 ? 3 : 5;
                   final interval = maxX <= 0
                       ? 1.0
-                      : (maxX / (maxLabels - 1)).ceilToDouble().clamp(1, 365);
+                      : (maxX / (maxLabels - 1)).ceilToDouble().clamp(1.0, 365.0);
                   return LineChart(
                     LineChartData(
                       minX: 0,

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Badge;
 
 import '../../../core/theme/design_tokens.dart';
 import '../../../core/theme/motion.dart';
