@@ -40,6 +40,32 @@ the **browser** (deployable as static files to **Cloudflare Pages / Workers**).
   light/dark/system modes, accessible tap targets and
   semantics labels, responsive layout (bottom nav on phones, rail on desktop/web).
 
+## Screenshots
+
+Phone screenshots with sample data (six weeks of daily weigh-ins). New to the
+app? The **[User Guide](docs/USER_GUIDE.md)** walks through every screen.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01-dashboard.png" width="220" alt="Dashboard"><br><b>Home</b> — log today's weight in one tap; current weight, streak, 7/30-day change and BMI at a glance.</td>
+    <td align="center"><img src="docs/screenshots/02-log.png" width="220" alt="Weight log"><br><b>Log</b> — history grouped by day, multiple timings per day, edit or delete any entry.</td>
+    <td align="center"><img src="docs/screenshots/03-trends.png" width="220" alt="Trends"><br><b>Trends</b> — chart with goal line, 7-day average, current rate and consistency.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/04-goals.png" width="220" alt="Goals"><br><b>Goals</b> — progress ring, required pace with safe-rate guidance, projected finish.</td>
+    <td align="center"><img src="docs/screenshots/05-themes.png" width="220" alt="Theme picker"><br><b>Themes</b> — ten color themes, each in light and dark, applied instantly.</td>
+    <td align="center"><img src="docs/screenshots/06-settings.png" width="220" alt="Settings"><br><b>Settings</b> — daily reminders, habit goals, and full control of your local data.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/07-celebration.png" width="220" alt="Celebration"><br><b>Celebrations</b> — confetti and encouragement on every log; bigger for badges and milestones.</td>
+    <td align="center"><img src="docs/screenshots/08-dashboard-dark.png" width="220" alt="Dark mode"><br><b>Dark mode</b> — every theme works in light, dark, or system mode.</td>
+    <td align="center"><img src="docs/screenshots/09-dashboard-sunset.png" width="220" alt="Sunset theme"><br><b>Sunset theme</b> — one of ten looks, from Ocean blue to Mono black-and-white.</td>
+  </tr>
+</table>
+
+Regenerate these screenshots any time with
+`flutter test tool/screenshots_test.dart` (see the harness header for details).
+
 ## Architecture
 
 Clean architecture with feature-first presentation and atomic-design widgets.
@@ -225,6 +251,14 @@ Run the tests and analyzer:
 flutter analyze
 flutter test
 ```
+
+Verified 2026-12-17 on Flutter 3.50.3 / Dart 3.14.3 (Linux):
+`flutter pub get` resolves, `flutter analyze` reports 0 errors
+(53 info-level lints, mostly the `material.dart` deprecation notice
+new in Flutter 3.47+), all 36 tests pass, and
+`flutter build web --release` succeeds. Native Android/iOS builds and
+on-device checks are still pending — see
+[docs/PLATFORM_VERIFICATION.md](docs/PLATFORM_VERIFICATION.md).
 
 ## Building & publishing
 
